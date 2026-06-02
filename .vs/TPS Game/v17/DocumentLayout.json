@@ -1,0 +1,285 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Unity\\assignment\\TPS Game\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|d:\\unity\\assignment\\tps game\\assets\\player_movment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|solutionrelative:assets\\player_movment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|d:\\unity\\assignment\\tps game\\assets\\3rdperson\u002Bfly\\scripts\\playerscripts\\movebehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|solutionrelative:assets\\3rdperson\u002Bfly\\scripts\\playerscripts\\movebehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|d:\\unity\\assignment\\tps game\\assets\\3rdperson\u002Bfly\\scripts\\playerscripts\\aimbehaviourbasic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|solutionrelative:assets\\3rdperson\u002Bfly\\scripts\\playerscripts\\aimbehaviourbasic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|d:\\unity\\assignment\\tps game\\assets\\3rdperson\u002Bfly\\scripts\\playerscripts\\basicbehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|solutionrelative:assets\\3rdperson\u002Bfly\\scripts\\playerscripts\\basicbehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|d:\\unity\\assignment\\tps game\\assets\\3rdperson\u002Bfly\\scripts\\playerscripts\\flybehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|solutionrelative:assets\\3rdperson\u002Bfly\\scripts\\playerscripts\\flybehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|d:\\unity\\assignment\\tps game\\assets\\quitebutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|solutionrelative:assets\\quitebutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|D:\\Unity\\assignment\\TPS Game\\assets\\letter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|solutionrelative:assets\\letter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|D:\\Unity\\assignment\\TPS Game\\assets\\exitbuttonscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|solutionrelative:assets\\exitbuttonscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40C07F33-E907-44AD-F1CE-32749447E6D8}|Unity.TextMeshPro.csproj|D:\\Unity\\assignment\\TPS Game\\library\\packagecache\\com.unity.ugui\\runtime\\tmp\\textmeshpro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40C07F33-E907-44AD-F1CE-32749447E6D8}|Unity.TextMeshPro.csproj|solutionrelative:library\\packagecache\\com.unity.ugui\\runtime\\tmp\\textmeshpro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|D:\\Unity\\assignment\\TPS Game\\assets\\playbuttonscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|solutionrelative:assets\\playbuttonscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|D:\\Unity\\assignment\\TPS Game\\assets\\cointext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|solutionrelative:assets\\cointext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|D:\\Unity\\assignment\\TPS Game\\assets\\keyboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|solutionrelative:assets\\keyboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|D:\\Unity\\assignment\\TPS Game\\assets\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|solutionrelative:assets\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Unity\\assignment\\TPS Game\\Assets\\puzzelText.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\puzzelText.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF23AD38-110A-4CAC-7472-0E8884447569}|Unity.RenderPipelines.Universal.Shaders.csproj|D:\\Unity\\assignment\\TPS Game\\library\\packagecache\\com.unity.render-pipelines.universal\\shaders\\terrain\\terrainlit.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{BF23AD38-110A-4CAC-7472-0E8884447569}|Unity.RenderPipelines.Universal.Shaders.csproj|solutionrelative:library\\packagecache\\com.unity.render-pipelines.universal\\shaders\\terrain\\terrainlit.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|D:\\Unity\\assignment\\TPS Game\\assets\\tpscameracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E01B402A-8EF8-3249-8C7C-9D473D2ABDD2}|Assembly-CSharp.csproj|solutionrelative:assets\\tpscameracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Player_Movment.cs",
+              "DocumentMoniker": "D:\\Unity\\assignment\\TPS Game\\Assets\\Player_Movment.cs",
+              "RelativeDocumentMoniker": "Assets\\Player_Movment.cs",
+              "ToolTip": "D:\\Unity\\assignment\\TPS Game\\Assets\\Player_Movment.cs",
+              "RelativeToolTip": "Assets\\Player_Movment.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAwwEsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T11:17:25.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MoveBehaviour.cs",
+              "DocumentMoniker": "D:\\Unity\\assignment\\TPS Game\\Assets\\3rdPerson\u002BFly\\Scripts\\PlayerScripts\\MoveBehaviour.cs",
+              "RelativeDocumentMoniker": "Assets\\3rdPerson\u002BFly\\Scripts\\PlayerScripts\\MoveBehaviour.cs",
+              "ToolTip": "D:\\Unity\\assignment\\TPS Game\\Assets\\3rdPerson\u002BFly\\Scripts\\PlayerScripts\\MoveBehaviour.cs",
+              "RelativeToolTip": "Assets\\3rdPerson\u002BFly\\Scripts\\PlayerScripts\\MoveBehaviour.cs",
+              "ViewState": "AgIAABIBAAAAAAAAAAAUwC4BAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T16:56:38.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FlyBehaviour.cs",
+              "DocumentMoniker": "D:\\Unity\\assignment\\TPS Game\\Assets\\3rdPerson\u002BFly\\Scripts\\PlayerScripts\\FlyBehaviour.cs",
+              "RelativeDocumentMoniker": "Assets\\3rdPerson\u002BFly\\Scripts\\PlayerScripts\\FlyBehaviour.cs",
+              "ToolTip": "D:\\Unity\\assignment\\TPS Game\\Assets\\3rdPerson\u002BFly\\Scripts\\PlayerScripts\\FlyBehaviour.cs",
+              "RelativeToolTip": "Assets\\3rdPerson\u002BFly\\Scripts\\PlayerScripts\\FlyBehaviour.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T16:56:24.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BasicBehaviour.cs",
+              "DocumentMoniker": "D:\\Unity\\assignment\\TPS Game\\Assets\\3rdPerson\u002BFly\\Scripts\\PlayerScripts\\BasicBehaviour.cs",
+              "RelativeDocumentMoniker": "Assets\\3rdPerson\u002BFly\\Scripts\\PlayerScripts\\BasicBehaviour.cs",
+              "ToolTip": "D:\\Unity\\assignment\\TPS Game\\Assets\\3rdPerson\u002BFly\\Scripts\\PlayerScripts\\BasicBehaviour.cs",
+              "RelativeToolTip": "Assets\\3rdPerson\u002BFly\\Scripts\\PlayerScripts\\BasicBehaviour.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T16:55:37.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AimBehaviourBasic.cs",
+              "DocumentMoniker": "D:\\Unity\\assignment\\TPS Game\\Assets\\3rdPerson\u002BFly\\Scripts\\PlayerScripts\\AimBehaviourBasic.cs",
+              "RelativeDocumentMoniker": "Assets\\3rdPerson\u002BFly\\Scripts\\PlayerScripts\\AimBehaviourBasic.cs",
+              "ToolTip": "D:\\Unity\\assignment\\TPS Game\\Assets\\3rdPerson\u002BFly\\Scripts\\PlayerScripts\\AimBehaviourBasic.cs",
+              "RelativeToolTip": "Assets\\3rdPerson\u002BFly\\Scripts\\PlayerScripts\\AimBehaviourBasic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T16:54:42.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "puzzelText.cs",
+              "DocumentMoniker": "D:\\Unity\\assignment\\TPS Game\\Assets\\puzzelText.cs",
+              "RelativeDocumentMoniker": "Assets\\puzzelText.cs",
+              "ToolTip": "D:\\Unity\\assignment\\TPS Game\\Assets\\puzzelText.cs",
+              "RelativeToolTip": "Assets\\puzzelText.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T08:00:23.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "quitebutton.cs",
+              "DocumentMoniker": "D:\\Unity\\assignment\\TPS Game\\Assets\\quitebutton.cs",
+              "RelativeDocumentMoniker": "Assets\\quitebutton.cs",
+              "ToolTip": "D:\\Unity\\assignment\\TPS Game\\Assets\\quitebutton.cs",
+              "RelativeToolTip": "Assets\\quitebutton.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T17:27:03.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Playbuttonscript.cs",
+              "DocumentMoniker": "D:\\Unity\\assignment\\TPS Game\\Assets\\Playbuttonscript.cs",
+              "RelativeDocumentMoniker": "Assets\\Playbuttonscript.cs",
+              "ToolTip": "D:\\Unity\\assignment\\TPS Game\\Assets\\Playbuttonscript.cs",
+              "RelativeToolTip": "Assets\\Playbuttonscript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T17:20:48.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "cointext.cs",
+              "DocumentMoniker": "D:\\Unity\\assignment\\TPS Game\\Assets\\cointext.cs",
+              "RelativeDocumentMoniker": "Assets\\cointext.cs",
+              "ToolTip": "D:\\Unity\\assignment\\TPS Game\\Assets\\cointext.cs",
+              "RelativeToolTip": "Assets\\cointext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T16:13:43.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "keyboard.cs",
+              "DocumentMoniker": "D:\\Unity\\assignment\\TPS Game\\Assets\\keyboard.cs",
+              "RelativeDocumentMoniker": "Assets\\keyboard.cs",
+              "ToolTip": "D:\\Unity\\assignment\\TPS Game\\Assets\\keyboard.cs",
+              "RelativeToolTip": "Assets\\keyboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T16:02:34.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Letter.cs",
+              "DocumentMoniker": "D:\\Unity\\assignment\\TPS Game\\Assets\\Letter.cs",
+              "RelativeDocumentMoniker": "Assets\\Letter.cs",
+              "ToolTip": "D:\\Unity\\assignment\\TPS Game\\Assets\\Letter.cs",
+              "RelativeToolTip": "Assets\\Letter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T11:42:48.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "book.cs",
+              "DocumentMoniker": "D:\\Unity\\assignment\\TPS Game\\Assets\\book.cs",
+              "RelativeDocumentMoniker": "Assets\\book.cs",
+              "ToolTip": "D:\\Unity\\assignment\\TPS Game\\Assets\\book.cs",
+              "RelativeToolTip": "Assets\\book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T15:51:58.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TextMeshPro.cs",
+              "DocumentMoniker": "D:\\Unity\\assignment\\TPS Game\\Library\\PackageCache\\com.unity.ugui\\Runtime\\TMP\\TextMeshPro.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.ugui\\Runtime\\TMP\\TextMeshPro.cs",
+              "ToolTip": "D:\\Unity\\assignment\\TPS Game\\Library\\PackageCache\\com.unity.ugui\\Runtime\\TMP\\TextMeshPro.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.ugui\\Runtime\\TMP\\TextMeshPro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T12:09:01.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "exitbuttonscript.cs",
+              "DocumentMoniker": "D:\\Unity\\assignment\\TPS Game\\Assets\\exitbuttonscript.cs",
+              "RelativeDocumentMoniker": "Assets\\exitbuttonscript.cs",
+              "ToolTip": "D:\\Unity\\assignment\\TPS Game\\Assets\\exitbuttonscript.cs",
+              "RelativeToolTip": "Assets\\exitbuttonscript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-19T18:11:03.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TerrainLit.shader",
+              "DocumentMoniker": "D:\\Unity\\assignment\\TPS Game\\Library\\PackageCache\\com.unity.render-pipelines.universal\\Shaders\\Terrain\\TerrainLit.shader",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.render-pipelines.universal\\Shaders\\Terrain\\TerrainLit.shader",
+              "ToolTip": "D:\\Unity\\assignment\\TPS Game\\Library\\PackageCache\\com.unity.render-pipelines.universal\\Shaders\\Terrain\\TerrainLit.shader",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.render-pipelines.universal\\Shaders\\Terrain\\TerrainLit.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2025-02-19T07:06:22.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TPSCameraController.cs",
+              "DocumentMoniker": "D:\\Unity\\assignment\\TPS Game\\Assets\\TPSCameraController.cs",
+              "RelativeDocumentMoniker": "Assets\\TPSCameraController.cs",
+              "ToolTip": "D:\\Unity\\assignment\\TPS Game\\Assets\\TPSCameraController.cs",
+              "RelativeToolTip": "Assets\\TPSCameraController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-18T18:23:44.161Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
